@@ -1,0 +1,9 @@
+Preprocessing: This is where the # directives are processed, such as #include and #define. One possible error could be  if one of these is misspelled such as #includ.
+
+Compilation: This is where we use the command gcc to compile a program to create and output file for running. The compiler translates the source code to assembly language. At this stage, it is possible that a syntax error in the program could arise such as printf("message.") without a semicolon at the end.
+
+Assembly: After being converted to assembly language by the compiler, this is where the assembler now converts the assembly language into object code producing an a.o file. A possible error at this stage could also be any syntax errors.
+
+Linking: This is where the linker combines the object file with the required libraries or other object files and creates the executable file such as a.out (default). One possible error at this stage would be using a function not found in   the linked libraries.
+
+Loading: This is when the program file is being prepared for execution. One error could be a missing library in the program.
