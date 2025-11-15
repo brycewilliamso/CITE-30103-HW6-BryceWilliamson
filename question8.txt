@@ -1,0 +1,1 @@
+As we have studied and seen, the difference between a global and local variable is that a global variable will retain   its value between function calls, while a local variable will not. This is because all the functions in a program access the same global variable, while a local variable can only be accessed inside that function/block of code. Both are useful in different cases.
